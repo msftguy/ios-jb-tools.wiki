@@ -1,6 +1,6 @@
 * Fill in the Info.plist file (in newbundle/Info.plist)
   * All info except the name of the root volume, you'll get that after you decrypt it.
-* Extract ipsw contents to 'zip' folder. 
+* Extract ipsw contents to a folder called 'zip'.
   * Use whatever base directory you think is convenient; further commands assume your current directory is that base directory that has this git repo cloned/unzipped to. 
 * Create the 'work' folder
   * Again, in the base working dir.
